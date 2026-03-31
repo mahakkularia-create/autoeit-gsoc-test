@@ -1,0 +1,26 @@
+Approach:
+
+I approached this task using a hybrid method combining automatic speech recognition (ASR) and manual transcription.
+
+First, I used the Whisper ASR model through Python to generate initial transcriptions of the audio files. This helped in identifying approximate sentence boundaries and getting a rough draft of the spoken content.
+
+However, since the dataset contains non-native Spanish speakers and elicited imitation responses, the ASR output contained several errors, including incorrect words, language mixing, and fragmented sentences. Therefore, I manually reviewed the audio and used it as the ground truth for transcription.
+
+While transcribing, I followed these principles:
+
+* I preserved the participant’s original speech and did not correct grammatical or vocabulary errors.
+* I transcribed disfluencies and incomplete utterances as they were spoken.
+* I marked unclear or unintelligible segments using [gibberish].
+* I marked pauses in speech using [pause].
+* I avoided guessing missing content and only transcribed what could be reasonably identified from the audio.
+
+This approach ensured that the final transcription reflects the participant’s actual production, which is essential for evaluating meaning retention in elicited imitation tasks.
+
+Challenges:
+
+* The audio contained long pauses due to the nature of elicited imitation tasks.
+* Some segments were difficult to understand due to non-native pronunciation.
+* The mixture of English prompts and Spanish responses sometimes confused the ASR model.
+* Certain words were partially audible, requiring careful listening and conservative transcription decisions.
+
+Overall, this process balanced the efficiency of automated tools with the accuracy of human judgment.
